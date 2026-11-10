@@ -1,7 +1,13 @@
 # Freshtime Agent Guide
 
 Freshtime is a Go CLI project using Cobra. This file is for engineering and
-operations guidance. For product/design context, read `CLAUDE.md`.
+operations guidance, and for product/design context.
+
+## Product and design context
+
+Freshtime is a small Cobra-based Go CLI. Keep product and design discussion
+lightweight unless the user revives the project. Engineering commands and file
+layout are below.
 
 ## Commands
 
